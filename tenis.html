@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coleção NOCTA</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #0d0d0d;
+            color: white;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+            background-color: black;
+            border-bottom: 1px solid #444;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            text-align: center;
+            padding: 10px;
+            background-color: #111;
+        }
+
+        nav a {
+            color: #77a6ff;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .produto-lista {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250, 1fr));
+            gap: 20px;
+        }
+
+        .produto {
+            background-color: #111;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .produto:hover {
+            transform: scale(1.03);
+            border-color: #77a6ff;
+        }
+
+        .produto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: black;
+            margin-top: 40px;
+            border-top: 1px solid #444;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Coleção Nike NOCTA</h1>
+        <p>A fusão entre performance, estilo e cultura.</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#produtos">Coleção</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre a Coleção</h2>
+        <p>
+            A linha <strong>NOCTA</strong>, criada em parceria com Drake e Nike, combina estética urbana 
+            com tecnologia de performance. Inspirada na vida noturna e nas viagens constantes, 
+            a coleção traz peças minimalistas, funcionais e cheias de estilo.
+        </p>
+    </section>
+
+    <section id="produtos">
+        <h2>Peças da Coleção</h2>
+
+        <div class="produto-lista">
+            <div class="produto">
+                <img src="https://via.placeholder.com/300x200" alt="NOCTA Jaqueta Tech">
+                <h3>Jaqueta Tech NOCTA</h3>
+                <p>Design funcional com isolamento térmico.</p>
+            </div>
+
+            <div class="produto">
+                <img src="https://via.placeholder.com/300x200" alt="NOCTA Hoodie Preto">
+                <h3>Hoodie Preto NOCTA</h3>
+                <p>Conforto premium com visual minimalista.</p>
+            </div>
+
+            <div class="produto">
+                <img src="https://via.placeholder.com/300x200" alt="NOCTA Track Pants">
+                <h3>Track Pants NOCTA</h3>
+                <p>Mobilidade com estilo streetwear.</p>
+            </div>
+
+            <div class="produto">
+                <img src="https://via.placeholder.com/300x200" alt="NOCTA Hot Step Air Terra">
+                <h3>Hot Step Air Terra</h3>
+                <p>O tênis icônico da colaboração NOCTA.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Quer saber mais? Entre em contato pelo e-mail:</p>
+        <p><strong>contato@nocta.com</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Coleção NOCTA – Site Demonstrativo</p>
+    </footer>
+
+</body>
+</html>
